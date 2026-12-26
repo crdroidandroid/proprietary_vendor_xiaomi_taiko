@@ -15670,7 +15670,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioaidlcommon",
                 "libaudioutils",
                 "libbase",
@@ -15716,7 +15716,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "android.hardware.common-V2-ndk",
                 "android.hardware.common.fmq-V1-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioutils",
                 "liblog",
                 "libstagefright_foundation",
@@ -15787,7 +15787,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioaidlcommon",
                 "libbase",
                 "libbinder_ndk",
@@ -15825,7 +15825,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioaidlcommon",
                 "libaudioutils",
                 "libbase",
@@ -15863,7 +15863,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioaidlcommon",
                 "libaudioutils",
                 "libbase",
@@ -15901,7 +15901,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioaidlcommon",
                 "libaudioutils",
                 "libbase",
@@ -15939,7 +15939,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioaidlcommon",
                 "libaudioutils",
                 "libbase",
@@ -15978,7 +15978,7 @@ cc_prebuilt_library_shared {
                 "libvibratorutils",
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioaidlcommon",
                 "libaudioutils",
                 "libbase",
@@ -16016,7 +16016,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioaidlcommon",
                 "libbase",
                 "libbinder_ndk",
@@ -16175,7 +16175,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioaidlcommon",
                 "libaudioutils",
                 "libbase",
@@ -16213,7 +16213,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioaidlcommon",
                 "libbinder_ndk",
                 "libfmq",
@@ -16444,7 +16444,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioaidlcommon",
                 "libaudioutils",
                 "libbase",
@@ -16482,7 +16482,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioaidlcommon",
                 "libaudioutils",
                 "libbase",
@@ -16520,7 +16520,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioaidlcommon",
                 "libaudioutils",
                 "libbase",
@@ -16750,7 +16750,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "android.hardware.audio.common@5.0",
-                "vendor.mediatek.hardware.bluetooth.audio@2.1",
+                "vendor.mediatek.hardware.bluetooth.audio@2.1-mt6789",
                 "android.hidl.safe_union@1.0",
                 "libhidlbase",
                 "liblog",
