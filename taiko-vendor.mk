@@ -1060,6 +1060,7 @@ PRODUCT_PACKAGES += \
     libvpudv3a_vcodec \
     libmtkcam_streaminfo_plugin-p1stt \
     nwk_opt_imp \
+    sensors.camera.light \
     libaecsw_mtk \
     libagc1sw_mtk \
     libagc2sw_mtk \
