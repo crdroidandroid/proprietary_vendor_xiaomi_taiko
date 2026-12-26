@@ -726,6 +726,7 @@ PRODUCT_PACKAGES += \
     libappgamepq \
     libapu_mdw \
     libarmnn_ndk.mtk.vndk \
+    libaudio_aidl_conversion_common_ndk-mt6789 \
     libaudio_param_parser-vnd \
     libaudiocompensationfilter_vendor \
     libaudiocomponentengine_vendor \
@@ -784,7 +785,7 @@ PRODUCT_PACKAGES += \
     libfgauge_gm30 \
     libfile_op \
     libforkexecwrap \
-    libformatter \
+    libformatter_vendor \
     libgz_gp_client \
     libgz_uree \
     libh264dec_customize \
@@ -798,7 +799,7 @@ PRODUCT_PACKAGES += \
     libifcutils_mtk \
     libimagebuffer_wrapper \
     libimgsensorca \
-    libion_mtk \
+    libion_mtk_vendor \
     libion_ulit \
     libispcameraca \
     libjpeg-alpha-oal_vendor \
@@ -852,7 +853,6 @@ PRODUCT_PACKAGES += \
     libvcodec_oal \
     libvp8dec_sa.ca7 \
     libvp9dec_sa.ca7 \
-    libwifi-hal-mtk \
     arm.mali.platform-V2-ndk \
     gc05a2_truly_front_mipi_raw_IdxMgr \
     gc05a2_truly_front_mipi_raw_tuning \
@@ -977,7 +977,6 @@ PRODUCT_PACKAGES += \
     liblpcnr \
     libmmagent \
     libmmlpqImpl \
-    libmnl \
     libmsnr \
     libmtk_drvb \
     libmtkcam.atmseventmgr \
@@ -1065,23 +1064,37 @@ PRODUCT_PACKAGES += \
     libaecsw_mtk \
     libagc1sw_mtk \
     libagc2sw_mtk \
+    libbassboostsw-mt6789 \
+    libbundleaidl-mt6789 \
     libdlbvolaidl \
+    libdownmixaidl-mt6789 \
+    libdynamicsprocessingaidl-mt6789 \
+    libenvreverbsw-mt6789 \
+    libequalizersw-mt6789 \
+    libextensioneffect-mt6789 \
+    libhapticgeneratoraidl-mt6789 \
+    libloudnessenhanceraidl-mt6789 \
     libmisoundfx_aidl \
     libnssw_mtk \
     libpreprocessingaidl_mtk \
+    libpresetreverbsw-mt6789 \
+    libreverbaidl-mt6789 \
     libspatializer \
     libspatializeraidl \
     libswdapaidl \
     libswgamedapaidl \
     libswspatializeraidl \
+    libvirtualizersw-mt6789 \
+    libvisualizeraidl-mt6789 \
+    libvolumesw-mt6789 \
     vendor.dolby.dms-V1-ndk \
     vendor.dolby.hardware.dms@2.0 \
     vendor.mediatek.framework.mtksf_ext-V3-ndk \
     vendor.mediatek.framework.mtksf_ext-V7-ndk \
     vendor.mediatek.hardware.audio@6.1 \
-    vendor.mediatek.hardware.bluetooth.audio-V1-ndk \
-    vendor.mediatek.hardware.bluetooth.audio@2.1 \
-    vendor.mediatek.hardware.bluetooth.audio@2.2 \
+    vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mt6789 \
+    vendor.mediatek.hardware.bluetooth.audio@2.1-mt6789 \
+    vendor.mediatek.hardware.bluetooth.audio@2.2-mt6789 \
     vendor.mediatek.hardware.camera.atms-V1-ndk \
     vendor.mediatek.hardware.camera.bgservice-V1-ndk \
     vendor.mediatek.hardware.camera.ccap@1.0 \
@@ -1098,12 +1111,12 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mmlpq-V3-ndk \
     vendor.mediatek.hardware.mmlpq-V4-ndk \
     vendor.mediatek.hardware.mtklight-V1-ndk \
-    vendor.mediatek.hardware.mtkpower-V1-ndk \
-    vendor.mediatek.hardware.mtkpower-V2-ndk \
+    vendor.mediatek.hardware.mtkpower-V1-ndk-mt6789 \
+    vendor.mediatek.hardware.mtkpower-V2-ndk-mt6789 \
     vendor.mediatek.hardware.mtkpower-V3-ndk \
     vendor.mediatek.hardware.mtkpower_applist-V3-ndk \
     vendor.mediatek.hardware.netdagent-V1-ndk \
-    vendor.mediatek.hardware.netdagent@1.0 \
+    vendor.mediatek.hardware.netdagent@1.0-mt6789 \
     vendor.mediatek.hardware.neuropilot.agent-V1-ndk \
     vendor.mediatek.hardware.neuropilot.agent@1.0 \
     vendor.mediatek.hardware.neuropilot.agent@1.1 \
@@ -1329,7 +1342,6 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libmmagent_so \
     vendor_lib64_libmml_so \
     vendor_lib64_libmmlpqImpl_so \
-    vendor_lib64_libmnl_so \
     vendor_lib64_libmsnr_so \
     vendor_lib64_libmtk_drvb_so \
     vendor_lib64_libmtk_mali_user_so \

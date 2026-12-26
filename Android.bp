@@ -1739,7 +1739,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libcutils",
                 "libgz_uree",
                 "libgz_gp_client",
@@ -1770,7 +1770,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libcutils",
                 "libgz_uree",
                 "libgz_gp_client",
@@ -1801,7 +1801,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libcutils",
                 "libgz_uree",
                 "libgz_gp_client",
@@ -1849,7 +1849,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.common-V2-ndk",
                 "android.hardware.common.fmq-V1-ndk",
                 "android.hardware.bluetooth.audio-impl-mediatek",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libbluetooth_audio_session_aidl_mtk",
                 "libstagefright_foundation",
                 "liblog",
@@ -1887,9 +1887,9 @@ cc_prebuilt_library_shared {
                 "libfmq",
                 "liblog",
                 "libbluetooth_audio_session_aidl_mtk",
-                "vendor.mediatek.hardware.bluetooth.audio-V1-ndk",
-                "vendor.mediatek.hardware.bluetooth.audio@2.1",
-                "vendor.mediatek.hardware.bluetooth.audio@2.2",
+                "vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mt6789",
+                "vendor.mediatek.hardware.bluetooth.audio@2.1-mt6789",
+                "vendor.mediatek.hardware.bluetooth.audio@2.2-mt6789",
                 "libc++",
                 "libc",
                 "libm",
@@ -1931,7 +1931,7 @@ cc_prebuilt_library_shared {
                 "vendor.mediatek.hardware.mtkpower@1.0",
                 "vendor.mediatek.hardware.mtkpower@1.1",
                 "vendor.mediatek.hardware.mtkpower@1.2",
-                "vendor.mediatek.hardware.mtkpower-V2-ndk",
+                "vendor.mediatek.hardware.mtkpower-V2-ndk-mt6789",
                 "libc++",
                 "libc",
                 "libm",
@@ -1989,7 +1989,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioaidlcommon",
                 "libaudioutils",
                 "libbase",
@@ -2070,7 +2070,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libcutils",
                 "libhardware",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "liblog",
                 "libc++",
                 "libc",
@@ -2122,7 +2122,7 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "libhidltransport",
                 "libhwbinder",
-                "vendor.mediatek.hardware.bluetooth.audio-V1-ndk",
+                "vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mt6789",
                 "android.hardware.bluetooth.audio-V5-ndk",
                 "android.hardware.audio.common@5.0",
                 "libtinycompress",
@@ -2628,8 +2628,8 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "android.hardware.bluetooth.audio-V5-ndk",
-                "vendor.mediatek.hardware.bluetooth.audio@2.1",
-                "vendor.mediatek.hardware.bluetooth.audio-V1-ndk",
+                "vendor.mediatek.hardware.bluetooth.audio@2.1-mt6789",
+                "vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mt6789",
                 "libbase",
                 "libbluetooth_audio_session_mediatek",
                 "libcutils",
@@ -2668,9 +2668,9 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "android.hardware.bluetooth.audio-V5-ndk",
-                "vendor.mediatek.hardware.bluetooth.audio@2.1",
-                "vendor.mediatek.hardware.bluetooth.audio@2.2",
-                "vendor.mediatek.hardware.bluetooth.audio-V1-ndk",
+                "vendor.mediatek.hardware.bluetooth.audio@2.1-mt6789",
+                "vendor.mediatek.hardware.bluetooth.audio@2.2-mt6789",
+                "vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mt6789",
                 "libbase",
                 "libbluetooth_audio_session_mediatek",
                 "libcutils",
@@ -2927,7 +2927,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libcutils",
                 "libutils",
                 "libgz_uree",
@@ -4119,7 +4119,7 @@ cc_prebuilt_library_shared {
                 "libjpeg-alpha_vendor",
                 "libaedv",
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libc++",
                 "libc",
                 "libm",
@@ -4477,6 +4477,37 @@ cc_prebuilt_library_shared {
                 "libdl",
                 "libm",
                 "libc",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libaudio_aidl_conversion_common_ndk-mt6789",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libaudio_aidl_conversion_common_ndk-mt6789.so",
+            ],
+            shared_libs: [
+                "android.media.audio.common.types-V4-ndk",
+                "android.hardware.audio.common-V4-ndk",
+                "liblog",
+                "libstagefright_foundation",
+                "libutils",
+                "libbase",
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
             ],
         },
     },
@@ -4851,7 +4882,7 @@ cc_prebuilt_library_shared {
                 "libbinder_ndk",
                 "libfmq",
                 "liblog",
-                "vendor.mediatek.hardware.bluetooth.audio-V1-ndk",
+                "vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mt6789",
                 "libhidlbase",
                 "libxml2",
                 "libflatbuffers-cpp",
@@ -4880,8 +4911,8 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libbluetooth_audio_session_mediatek.so",
             ],
             shared_libs: [
-                "vendor.mediatek.hardware.bluetooth.audio@2.1",
-                "vendor.mediatek.hardware.bluetooth.audio@2.2",
+                "vendor.mediatek.hardware.bluetooth.audio@2.1-mt6789",
+                "vendor.mediatek.hardware.bluetooth.audio@2.2-mt6789",
                 "libbase",
                 "libcutils",
                 "libfmq",
@@ -5391,7 +5422,7 @@ cc_prebuilt_library_shared {
                 "libcodec2_vndk",
                 "libutils",
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libdmabufheap",
                 "libexpat",
                 "libc++",
@@ -5423,7 +5454,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.media.c2-V1-ndk",
                 "libbinder_ndk",
                 "libcodec2_aidl",
-                "libformatter",
+                "libformatter_vendor",
                 "libdpframework",
                 "android.hardware.graphics.bufferqueue@2.0",
                 "android.hardware.media.bufferpool2-V2-ndk",
@@ -5449,7 +5480,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libion",
                 "libdmabufheap",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libcodec2_mtk_c2store",
                 "libcodec2_vpp_qt_plugin",
                 "libcodec2_vpp_mi_plugin",
@@ -5484,7 +5515,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.media.c2-V1-ndk",
                 "libbinder_ndk",
                 "libcodec2_aidl",
-                "libformatter",
+                "libformatter_vendor",
                 "libdpframework",
                 "android.hardware.graphics.bufferqueue@2.0",
                 "android.hardware.media.bufferpool2-V2-ndk",
@@ -5510,7 +5541,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libion",
                 "libdmabufheap",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libcodec2_mtk_c2store",
                 "libcodec2_vpp_fa_plugin",
                 "libcodec2_vpp_ft_plugin",
@@ -5834,7 +5865,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libcutils",
                 "libdmabufheap",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libc++",
                 "libc",
                 "libm",
@@ -6326,7 +6357,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libformatter",
+    name: "libformatter_vendor",
+    stem: "libformatter",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -6337,7 +6369,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libformatter.so",
             ],
             shared_libs: [
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libdmabufheap",
                 "libutils",
                 "libion",
@@ -6535,7 +6567,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libcutils",
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libdmabufheap",
                 "libc++",
                 "libc",
@@ -6669,7 +6701,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "liblog",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libion",
                 "libdmabufheap",
                 "libc++",
@@ -6712,7 +6744,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libion_mtk",
+    name: "libion_mtk_vendor",
+    stem: "libion_mtk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -6780,7 +6813,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libcutils",
                 "libdmabufheap",
                 "libgz_uree",
@@ -7678,10 +7711,10 @@ cc_prebuilt_library_shared {
                 "libtinyxml2-v36",
                 "libhidlbase",
                 "libhardware",
-                "vendor.mediatek.hardware.netdagent@1.0",
+                "vendor.mediatek.hardware.netdagent@1.0-mt6789",
                 "vendor.mediatek.hardware.netdagent-V1-ndk",
-                "vendor.mediatek.hardware.bluetooth.audio@2.1",
-                "vendor.mediatek.hardware.bluetooth.audio@2.2",
+                "vendor.mediatek.hardware.bluetooth.audio@2.1-mt6789",
+                "vendor.mediatek.hardware.bluetooth.audio@2.2-mt6789",
                 "vendor.mediatek.hardware.mtkpower@1.0",
                 "vendor.mediatek.hardware.mtkpower@1.1",
                 "vendor.mediatek.hardware.mtkpower@1.2",
@@ -8002,7 +8035,7 @@ cc_prebuilt_library_shared {
                 "libgralloctypes",
                 "libhidlbase",
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "liblog",
                 "libmvpu_wrapper",
                 "libnativewindow",
@@ -8219,35 +8252,6 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libvcodec_oal",
                 "libthha",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libwifi-hal-mtk",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libwifi-hal-mtk.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libcutils",
-                "liblog",
-                "libnl",
-                "libutils",
                 "libc++",
                 "libc",
                 "libm",
@@ -8565,7 +8569,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libdmabufheap",
                 "liblog",
                 "libcutils",
@@ -8729,7 +8733,7 @@ cc_prebuilt_library_shared {
                 "libmtkcam_modulehelper",
                 "libion",
                 "libcamalgo.utility",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libmtkcam_stdutils",
                 "libc",
                 "libm",
@@ -8768,7 +8772,7 @@ cc_prebuilt_library_shared {
                 "libcam.iopipe",
                 "libcamalgo.utility",
                 "lib3a.ae.core",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "lib3a.ccudrv",
                 "libmtkcam_stdutils",
                 "libc",
@@ -9421,7 +9425,7 @@ cc_prebuilt_library_shared {
                 "libmtkcam_fwkutils",
                 "libmtkcam_modulehelper",
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libmtkcam_imem",
                 "libmtkcam_metastore",
                 "libJpgEncPipe",
@@ -10282,7 +10286,7 @@ cc_prebuilt_library_shared {
                 "lib3a.ccudrv",
                 "lib3a.ccuif",
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "lib3a.n3d3a",
                 "libfeatureiodrv_mem",
                 "libcamalgo.ispfeature",
@@ -10335,7 +10339,7 @@ cc_prebuilt_library_shared {
                 "libbinder_ndk",
                 "android.hardware.power@1.0",
                 "vendor.mediatek.hardware.power@2.0",
-                "vendor.mediatek.hardware.mtkpower-V1-ndk",
+                "vendor.mediatek.hardware.mtkpower-V1-ndk-mt6789",
                 "libcamalgo.nr",
                 "libmtkcam_mapping_mgr",
                 "libaedv",
@@ -11148,7 +11152,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/mt6789/libcamalgo.platform2.so",
             ],
             shared_libs: [
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libion",
                 "libdmabufheap",
                 "libmtkcam_tuning_utils",
@@ -11235,7 +11239,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libmtkcam_imem",
                 "libmtkcam_stdutils",
                 "libc++",
@@ -12371,7 +12375,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libcutils",
                 "liblog",
                 "libutils",
@@ -12409,31 +12413,6 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libpqhdrmetaparser",
                 "libgralloc_extra",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "mt6789",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libmnl",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/mt6789/libmnl.so",
-            ],
-            shared_libs: [
                 "libc++",
                 "libc",
                 "libm",
@@ -12685,7 +12664,7 @@ cc_prebuilt_library_shared {
                 "libsync",
                 "libdpframework",
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libmtkcam_tuning_utils",
                 "libcam.feature_utils",
                 "libladder",
@@ -12796,7 +12775,7 @@ cc_prebuilt_library_shared {
                 "libeffecthal.base",
                 "libcam.iopipe",
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libdpframework",
                 "libc++",
                 "libc",
@@ -13808,7 +13787,7 @@ cc_prebuilt_library_shared {
                 "libfeature_3dnr",
                 "libfeature_rss",
                 "libfeature_fsc",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libion",
                 "libmtkcam_pipeline",
                 "libfeature_eis",
@@ -13916,7 +13895,7 @@ cc_prebuilt_library_shared {
                 "libion",
                 "libdmabufheap",
                 "libmtkcam_ulog",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libmtkcam_stdutils",
                 "libgz_uree",
                 "libc",
@@ -13949,7 +13928,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libnativewindow",
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libaedv",
                 "libdmabufheap",
                 "libmtkcam_stdutils",
@@ -14867,7 +14846,7 @@ cc_prebuilt_library_shared {
                 "libmtkcam_stdutils",
                 "libmtkcam_imem",
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libc++",
                 "libc",
                 "libm",
@@ -15382,7 +15361,7 @@ cc_prebuilt_library_shared {
                 "libbwc",
                 "liblog",
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libmtk_drvb",
                 "libc++",
                 "libc",
@@ -15444,7 +15423,7 @@ cc_prebuilt_library_shared {
                 "libvcodec_utility_v3a",
                 "liblog",
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libc++",
                 "libc",
                 "libm",
@@ -15577,7 +15556,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioaidlcommon",
                 "libaudioutils",
                 "libbase",
@@ -15615,7 +15594,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioaidlcommon",
                 "libaudioutils",
                 "libbase",
@@ -15653,6 +15632,44 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
+                "libaudioaidlcommon",
+                "libaudioutils",
+                "libbase",
+                "libbinder_ndk",
+                "libcutils",
+                "libfmq",
+                "liblog",
+                "libutils",
+                "android.hardware.common-V2-ndk",
+                "android.hardware.common.fmq-V1-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "soundfx",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libbassboostsw-mt6789",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/soundfx/libbassboostsw-mt6789.so",
+            ],
+            shared_libs: [
+                "android.hardware.audio.effect-V3-ndk",
+                "android.media.audio.common.types-V4-ndk",
                 "libaudio_aidl_conversion_common_ndk",
                 "libaudioaidlcommon",
                 "libaudioutils",
@@ -15664,6 +15681,45 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "android.hardware.common-V2-ndk",
                 "android.hardware.common.fmq-V1-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "soundfx",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libbundleaidl-mt6789",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/soundfx/libbundleaidl-mt6789.so",
+            ],
+            shared_libs: [
+                "android.hardware.audio.effect-V3-ndk",
+                "android.media.audio.common.types-V4-ndk",
+                "libaudioaidlcommon",
+                "libbase",
+                "libbinder_ndk",
+                "libcutils",
+                "libfmq",
+                "libutils",
+                "android.hardware.common-V2-ndk",
+                "android.hardware.common.fmq-V1-ndk",
+                "libaudio_aidl_conversion_common_ndk",
+                "libaudioutils",
+                "liblog",
+                "libstagefright_foundation",
                 "libc++",
                 "libc",
                 "libm",
@@ -15693,6 +15749,82 @@ cc_prebuilt_library_shared {
                 "libdlbpreg",
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
+                "libaudioaidlcommon",
+                "libaudioutils",
+                "libbase",
+                "libbinder_ndk",
+                "libcutils",
+                "libfmq",
+                "liblog",
+                "libutils",
+                "android.hardware.common-V2-ndk",
+                "android.hardware.common.fmq-V1-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "soundfx",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libdownmixaidl-mt6789",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/soundfx/libdownmixaidl-mt6789.so",
+            ],
+            shared_libs: [
+                "android.hardware.audio.effect-V3-ndk",
+                "android.media.audio.common.types-V4-ndk",
+                "libaudio_aidl_conversion_common_ndk",
+                "libaudioaidlcommon",
+                "libbase",
+                "libbinder_ndk",
+                "libfmq",
+                "libutils",
+                "android.hardware.common-V2-ndk",
+                "android.hardware.common.fmq-V1-ndk",
+                "libaudioutils",
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "soundfx",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libdynamicsprocessingaidl-mt6789",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/soundfx/libdynamicsprocessingaidl-mt6789.so",
+            ],
+            shared_libs: [
+                "android.hardware.audio.effect-V3-ndk",
+                "android.media.audio.common.types-V4-ndk",
                 "libaudio_aidl_conversion_common_ndk",
                 "libaudioaidlcommon",
                 "libaudioutils",
@@ -15704,6 +15836,197 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "android.hardware.common-V2-ndk",
                 "android.hardware.common.fmq-V1-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "soundfx",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libenvreverbsw-mt6789",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/soundfx/libenvreverbsw-mt6789.so",
+            ],
+            shared_libs: [
+                "android.hardware.audio.effect-V3-ndk",
+                "android.media.audio.common.types-V4-ndk",
+                "libaudio_aidl_conversion_common_ndk",
+                "libaudioaidlcommon",
+                "libaudioutils",
+                "libbase",
+                "libbinder_ndk",
+                "libcutils",
+                "libfmq",
+                "liblog",
+                "libutils",
+                "android.hardware.common-V2-ndk",
+                "android.hardware.common.fmq-V1-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "soundfx",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libequalizersw-mt6789",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/soundfx/libequalizersw-mt6789.so",
+            ],
+            shared_libs: [
+                "android.hardware.audio.effect-V3-ndk",
+                "android.media.audio.common.types-V4-ndk",
+                "libaudio_aidl_conversion_common_ndk",
+                "libaudioaidlcommon",
+                "libaudioutils",
+                "libbase",
+                "libbinder_ndk",
+                "libcutils",
+                "libfmq",
+                "liblog",
+                "libutils",
+                "android.hardware.common-V2-ndk",
+                "android.hardware.common.fmq-V1-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "soundfx",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libextensioneffect-mt6789",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/soundfx/libextensioneffect-mt6789.so",
+            ],
+            shared_libs: [
+                "android.hardware.audio.effect-V3-ndk",
+                "android.media.audio.common.types-V4-ndk",
+                "libaudio_aidl_conversion_common_ndk",
+                "libaudioaidlcommon",
+                "libaudioutils",
+                "libbase",
+                "libbinder_ndk",
+                "libcutils",
+                "libfmq",
+                "liblog",
+                "libutils",
+                "android.hardware.common-V2-ndk",
+                "android.hardware.common.fmq-V1-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "soundfx",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libhapticgeneratoraidl-mt6789",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/soundfx/libhapticgeneratoraidl-mt6789.so",
+            ],
+            shared_libs: [
+                "libvibratorutils",
+                "android.hardware.audio.effect-V3-ndk",
+                "android.media.audio.common.types-V4-ndk",
+                "libaudio_aidl_conversion_common_ndk",
+                "libaudioaidlcommon",
+                "libaudioutils",
+                "libbase",
+                "libbinder_ndk",
+                "libcutils",
+                "libfmq",
+                "liblog",
+                "libutils",
+                "android.hardware.common-V2-ndk",
+                "android.hardware.common.fmq-V1-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "soundfx",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libloudnessenhanceraidl-mt6789",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/soundfx/libloudnessenhanceraidl-mt6789.so",
+            ],
+            shared_libs: [
+                "android.hardware.audio.effect-V3-ndk",
+                "android.media.audio.common.types-V4-ndk",
+                "libaudio_aidl_conversion_common_ndk",
+                "libaudioaidlcommon",
+                "libbase",
+                "libbinder_ndk",
+                "libfmq",
+                "libutils",
+                "android.hardware.common-V2-ndk",
+                "android.hardware.common.fmq-V1-ndk",
+                "libaudioutils",
+                "libcutils",
+                "liblog",
                 "libc++",
                 "libc",
                 "libm",
@@ -15731,7 +16054,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.media.audio.common.types-V4-ndk",
                 "libalsautilsv2",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioutils",
                 "libnbaio_mono",
                 "libmedia_helper",
@@ -15776,7 +16099,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioaidlcommon",
                 "libaudioutils",
                 "libbase",
@@ -15814,7 +16137,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioaidlcommon",
                 "libbase",
                 "libbinder_ndk",
@@ -15825,6 +16148,82 @@ cc_prebuilt_library_shared {
                 "libaudioutils",
                 "liblog",
                 "libutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "soundfx",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libpresetreverbsw-mt6789",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/soundfx/libpresetreverbsw-mt6789.so",
+            ],
+            shared_libs: [
+                "android.hardware.audio.effect-V3-ndk",
+                "android.media.audio.common.types-V4-ndk",
+                "libaudio_aidl_conversion_common_ndk",
+                "libaudioaidlcommon",
+                "libaudioutils",
+                "libbase",
+                "libbinder_ndk",
+                "libcutils",
+                "libfmq",
+                "liblog",
+                "libutils",
+                "android.hardware.common-V2-ndk",
+                "android.hardware.common.fmq-V1-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "soundfx",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libreverbaidl-mt6789",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/soundfx/libreverbaidl-mt6789.so",
+            ],
+            shared_libs: [
+                "android.hardware.audio.effect-V3-ndk",
+                "android.media.audio.common.types-V4-ndk",
+                "libaudio_aidl_conversion_common_ndk",
+                "libaudioaidlcommon",
+                "libbinder_ndk",
+                "libfmq",
+                "libutils",
+                "android.hardware.common-V2-ndk",
+                "android.hardware.common.fmq-V1-ndk",
+                "libaudioutils",
+                "libbase",
+                "libcutils",
+                "liblog",
                 "libc++",
                 "libc",
                 "libm",
@@ -15880,7 +16279,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.audio.effect-V3-ndk",
                 "android.media.audio.common.types-V4-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libaudioaidlcommon",
                 "libaudioutils",
                 "libbase",
@@ -15928,7 +16327,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "android.hardware.common-V2-ndk",
                 "android.hardware.common.fmq-V1-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libstagefright_foundation",
                 "libdapparamstorage",
                 "libdlbpreg",
@@ -15974,7 +16373,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "android.hardware.common-V2-ndk",
                 "android.hardware.common.fmq-V1-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libc++",
                 "libc",
                 "libm",
@@ -16012,12 +16411,126 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "android.hardware.common-V2-ndk",
                 "android.hardware.common.fmq-V1-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libdapparamstorage",
                 "libspatializerparamstorage",
                 "libstagefright_foundation",
                 "libdlbpreg",
                 "libdmshal",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "soundfx",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libvirtualizersw-mt6789",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/soundfx/libvirtualizersw-mt6789.so",
+            ],
+            shared_libs: [
+                "android.hardware.audio.effect-V3-ndk",
+                "android.media.audio.common.types-V4-ndk",
+                "libaudio_aidl_conversion_common_ndk",
+                "libaudioaidlcommon",
+                "libaudioutils",
+                "libbase",
+                "libbinder_ndk",
+                "libcutils",
+                "libfmq",
+                "liblog",
+                "libutils",
+                "android.hardware.common-V2-ndk",
+                "android.hardware.common.fmq-V1-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "soundfx",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libvisualizeraidl-mt6789",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/soundfx/libvisualizeraidl-mt6789.so",
+            ],
+            shared_libs: [
+                "android.hardware.audio.effect-V3-ndk",
+                "android.media.audio.common.types-V4-ndk",
+                "libaudio_aidl_conversion_common_ndk",
+                "libaudioaidlcommon",
+                "libaudioutils",
+                "libbase",
+                "libbinder_ndk",
+                "libfmq",
+                "liblog",
+                "libutils",
+                "android.hardware.common-V2-ndk",
+                "android.hardware.common.fmq-V1-ndk",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "soundfx",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libvolumesw-mt6789",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/soundfx/libvolumesw-mt6789.so",
+            ],
+            shared_libs: [
+                "android.hardware.audio.effect-V3-ndk",
+                "android.media.audio.common.types-V4-ndk",
+                "libaudio_aidl_conversion_common_ndk",
+                "libaudioaidlcommon",
+                "libaudioutils",
+                "libbase",
+                "libbinder_ndk",
+                "libcutils",
+                "libfmq",
+                "liblog",
+                "libutils",
+                "android.hardware.common-V2-ndk",
+                "android.hardware.common.fmq-V1-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -16167,7 +16680,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.bluetooth.audio-V1-ndk",
+    name: "vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mt6789",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -16175,7 +16688,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so",
+                "proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mt6789.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -16195,7 +16708,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.bluetooth.audio@2.1",
+    name: "vendor.mediatek.hardware.bluetooth.audio@2.1-mt6789",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -16203,7 +16716,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.1.so",
+                "proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.1-mt6789.so",
             ],
             shared_libs: [
                 "android.hardware.audio.common@5.0",
@@ -16225,7 +16738,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.bluetooth.audio@2.2",
+    name: "vendor.mediatek.hardware.bluetooth.audio@2.2-mt6789",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -16233,7 +16746,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.2.so",
+                "proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.2-mt6789.so",
             ],
             shared_libs: [
                 "android.hardware.audio.common@5.0",
@@ -16683,7 +17196,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.mtkpower-V1-ndk",
+    name: "vendor.mediatek.hardware.mtkpower-V1-ndk-mt6789",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -16691,7 +17204,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.mediatek.hardware.mtkpower-V1-ndk.so",
+                "proprietary/vendor/lib64/vendor.mediatek.hardware.mtkpower-V1-ndk-mt6789.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -16708,7 +17221,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.mtkpower-V2-ndk",
+    name: "vendor.mediatek.hardware.mtkpower-V2-ndk-mt6789",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -16716,7 +17229,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.mediatek.hardware.mtkpower-V2-ndk.so",
+                "proprietary/vendor/lib64/vendor.mediatek.hardware.mtkpower-V2-ndk-mt6789.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -16808,7 +17321,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.netdagent@1.0",
+    name: "vendor.mediatek.hardware.netdagent@1.0-mt6789",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -16816,7 +17329,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.mediatek.hardware.netdagent@1.0.so",
+                "proprietary/vendor/lib64/vendor.mediatek.hardware.netdagent@1.0-mt6789.so",
             ],
             shared_libs: [
                 "libhidlbase",
@@ -17401,7 +17914,7 @@ cc_prebuilt_binary {
                 "android.hardware.common-V2-ndk",
                 "android.hardware.common.fmq-V1-ndk",
                 "android.hardware.audio.core-impl-mediatek",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk-mt6789",
                 "libbluetooth_audio_session_aidl_mtk",
                 "libmedia_helper",
                 "libstagefright_foundation",
@@ -18029,7 +18542,7 @@ cc_prebuilt_binary {
                 "libbase",
                 "liblog",
                 "libion",
-                "libion_mtk",
+                "libion_mtk_vendor",
                 "libdpframework",
                 "libsync",
                 "libutils",
@@ -19564,13 +20077,6 @@ install_symlink {
     soc_specific: true,
     installed_location: "lib64/libmmlpqImpl.so",
     symlink_target: "/vendor/lib64/mt6789/libmmlpqImpl.so",
-}
-
-install_symlink {
-    name: "vendor_lib64_libmnl_so",
-    soc_specific: true,
-    installed_location: "lib64/libmnl.so",
-    symlink_target: "/vendor/lib64/mt6789/libmnl.so",
 }
 
 install_symlink {
