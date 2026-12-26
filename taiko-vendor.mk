@@ -829,6 +829,7 @@ PRODUCT_PACKAGES += \
     libnvram \
     libnvram_sec \
     libnwk_opt_halwrap_vendor \
+    libperfctl_mt6789 \
     libpixelflinger \
     libpower_timer \
     libpowerhal \
