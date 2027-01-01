@@ -560,6 +560,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/taiko/proprietary/vendor/firmware/WIFI_RAM_CODE_soc2_2_1e_1.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/WIFI_RAM_CODE_soc2_2_1e_1.bin \
     vendor/xiaomi/taiko/proprietary/vendor/firmware/WMT_SOC.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/WMT_SOC.cfg \
     vendor/xiaomi/taiko/proprietary/vendor/firmware/connfem.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/connfem.cfg \
+    vendor/xiaomi/taiko/proprietary/vendor/firmware/fm_cust.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/fm_cust.cfg \
     vendor/xiaomi/taiko/proprietary/vendor/firmware/focaltech_mp_fw_huaxing.ini:$(TARGET_COPY_OUT_VENDOR)/firmware/focaltech_mp_fw_huaxing.ini \
     vendor/xiaomi/taiko/proprietary/vendor/firmware/focaltech_ts_fw_huaxing.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/focaltech_ts_fw_huaxing.bin \
     vendor/xiaomi/taiko/proprietary/vendor/firmware/frsm-spk1.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/frsm-spk1.bin \
@@ -567,6 +568,10 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/taiko/proprietary/vendor/firmware/frsm-spk3.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/frsm-spk3.bin \
     vendor/xiaomi/taiko/proprietary/vendor/firmware/frsm-spk4.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/frsm-spk4.bin \
     vendor/xiaomi/taiko/proprietary/vendor/firmware/lib3a.ccu:$(TARGET_COPY_OUT_VENDOR)/firmware/lib3a.ccu \
+    vendor/xiaomi/taiko/proprietary/vendor/firmware/mt6631_fm_v1_coeff.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6631_fm_v1_coeff.bin \
+    vendor/xiaomi/taiko/proprietary/vendor/firmware/mt6631_fm_v1_patch.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6631_fm_v1_patch.bin \
+    vendor/xiaomi/taiko/proprietary/vendor/firmware/mt6635_fm_v1_coeff.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6635_fm_v1_coeff.bin \
+    vendor/xiaomi/taiko/proprietary/vendor/firmware/mt6635_fm_v1_patch.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6635_fm_v1_patch.bin \
     vendor/xiaomi/taiko/proprietary/vendor/firmware/novatek_ts_fw_boe.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek_ts_fw_boe.bin \
     vendor/xiaomi/taiko/proprietary/vendor/firmware/novatek_ts_fw_tm.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek_ts_fw_tm.bin \
     vendor/xiaomi/taiko/proprietary/vendor/firmware/novatek_ts_mp_boe.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek_ts_mp_boe.bin \
